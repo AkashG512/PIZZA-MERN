@@ -1,6 +1,6 @@
 import React from "react";
 import { IoBagHandleOutline } from "react-icons/io5";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 
 const Combocard = ({ title, description, price, image }) => {
   return (
